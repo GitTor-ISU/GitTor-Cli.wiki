@@ -2,10 +2,6 @@
 ```
 make
 ```
-or build faster with multiple jobs:
-```
-make -j
-```
 To specify which build you want, pass in the arguments `dev` or `prod` like so.
 ```
 make dev
